@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EGAT - Electricity Generating Authority of Thailand (Clone)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-spacer"></div>
+      <a href="#" class="brand-logo" aria-label="EGAT Home">
+        <span class="logo-mark" aria-hidden="true">⚡</span>
+        <span class="logo-text">EGAT</span>
+      </a>
+      <button class="menu-btn" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Slide-out Navigation Drawer -->
+  <div class="nav-backdrop" id="navBackdrop"></div>
+  <nav class="nav-drawer" id="navDrawer" aria-label="Main navigation">
+    <div class="drawer-header">
+      <span class="logo-text">EGAT</span>
+      <button class="drawer-close" id="drawerClose" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#mission">EGAT Mission</a></li>
+      <li><a href="#business">EGAT Business</a></li>
+      <li><a href="#innovation">Innovations &amp; Sustainability</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#news">News</a></li>
+      <li><a href="#group">EGAT Group</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <!-- Floating Accessibility Button (matches live site left edge) -->
+  <button class="accessibility-btn" id="accessBtn" title="Accessibility options" aria-label="Accessibility options">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <circle cx="12" cy="12" r="10"></circle>
+      <circle cx="12" cy="7.5" r="1" fill="currentColor"></circle>
+      <path d="M7.5 10.5h9M12 10.5v4.5M10 18l2-3 2 3"></path>
+    </svg>
+  </button>
+
+  <main>
+    <!-- Hero Slider -->
+    <section class="hero" id="hero">
+      <div class="hero-slides">
+        <div class="hero-slide active" style="background: linear-gradient(120deg, #0d5c75 0%, #1c8a9e 45%, #2f6f4e 100%);">
+          <div class="hero-overlay-pattern"></div>
+          <div class="hero-content">
+            <h1>Electricity Generating Authority of Thailand</h1>
+            <p>Delivering reliable, clean, and sustainable energy for Thailand and the ASEAN region.</p>
+          </div>
+          <div class="hero-caption">Rajjaprabha Dam, Surat Thani</div>
+        </div>
+        <div class="hero-slide" style="background: linear-gradient(120deg, #0b3d91 0%, #1d5fa7 55%, #f5c400 130%);">
+          <div class="hero-overlay-pattern"></div>
+          <div class="hero-content">
+            <h1>Hydro-Floating Solar Hybrid</h1>
+            <p>Combining solar energy with hydropower for grid stability and carbon neutrality.</p>
+          </div>
+          <div class="hero-caption">Sirindhorn Dam, Ubon Ratchathani</div>
+        </div>
+        <div class="hero-slide" style="background: linear-gradient(120deg, #1b4332 0%, #2d6a4f 55%, #40916c 100%);">
+          <div class="hero-overlay-pattern"></div>
+          <div class="hero-content">
+            <h1>EGAT Carbon Neutrality</h1>
+            <p>Advancing renewable generation, smart transmission, and energy innovation.</p>
+          </div>
+          <div class="hero-caption">EGAT Green Energy Initiative</div>
+        </div>
+      </div>
+
+      <div class="hero-dots" id="heroDots" role="tablist" aria-label="Hero slides">
+        <button class="dot active" data-slide="0" aria-label="Slide 1"></button>
+        <button class="dot" data-slide="1" aria-label="Slide 2"></button>
+        <button class="dot" data-slide="2" aria-label="Slide 3"></button>
+      </div>
+    </section>
+
+    <!-- EGAT Mission -->
+    <section class="section" id="mission">
+      <div class="container">
+        <h2 class="section-title"><span>EGAT Mission</span></h2>
+        <div class="mission-grid">
+          <article class="mission-card">
+            <div class="card-banner banner-power">
+              <span class="card-badge">Generation</span>
+            </div>
+            <div class="card-body">
+              <h3>Power Plants &amp; Dams</h3>
+              <p>Operating thermal, combined cycle, and hydroelectric power plants nationwide to ensure stable electricity supply.</p>
+            </div>
+          </article>
+
+          <article class="mission-card">
+            <div class="card-banner banner-grid">
+              <span class="card-badge">Transmission</span>
+            </div>
+            <div class="card-body">
+              <h3>Transmission Lines</h3>
+              <p>Managing Thailand's high-voltage transmission network connecting generation sources to regional grids.</p>
+            </div>
+          </article>
+
+          <article class="mission-card">
+            <div class="card-banner banner-renew">
+              <span class="card-badge">Clean Energy</span>
+            </div>
+            <div class="card-body">
+              <h3>Renewables</h3>
+              <p>Developing solar, wind, hydro-floating solar hybrids, and energy storage systems for a greener future.</p>
+            </div>
+          </article>
+
+          <article class="mission-card">
+            <div class="card-banner banner-fuel">
+              <span class="card-badge">Resources</span>
+            </div>
+            <div class="card-body">
+              <h3>Fuel for Electricity Generation</h3>
+              <p>Securing sustainable and diversified fuel sources including natural gas, lignite, and LNG.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EGAT Business & Publications -->
+    <section class="section section-alt" id="business">
+      <div class="container split-layout">
+        <div class="split-col">
+          <h2 class="section-title left"><span>EGAT Business</span></h2>
+          <p class="lead-text">
+            EGAT provides comprehensive power industry services across Thailand and ASEAN, including engineering consulting,
+            power plant operation &amp; maintenance, transmission system services, and energy innovation solutions.
+          </p>
+          <a href="#contact" class="btn-primary">Learn More</a>
+        </div>
+
+        <div class="split-col" id="publications">
+          <h2 class="section-title left"><span>Publication</span></h2>
+          <div class="pub-list">
+            <a href="#" class="pub-card">
+              <div class="pub-icon">AR</div>
+              <div>
+                <h4>Annual Report 2025</h4>
+                <p>Corporate performance, financial highlights, and strategic outlook.</p>
+              </div>
+            </a>
+            <a href="#" class="pub-card">
+              <div class="pub-icon green">SR</div>
+              <div>
+                <h4>Sustainability Report 2025</h4>
+                <p>ESG progress, decarbonization roadmap, and community initiatives.</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Innovation -->
+    <section class="section" id="innovation">
+      <div class="container">
+        <h2 class="section-title"><span>Innovations &amp; Sustainability</span></h2>
+        <div class="feature-box">
+          <div class="feature-media">
+            <div class="feature-placeholder">Hydro-Floating Solar Hybrid</div>
+          </div>
+          <div class="feature-content">
+            <span class="feature-tag">Featured Project</span>
+            <h3>Hydro-Floating Solar Hybrid at Sirindhorn Dam, EGAT</h3>
+            <p>
+              One of the world's largest hydro-floating solar hybrid projects, integrating solar panels with existing
+              hydropower infrastructure to maximize clean energy generation while conserving water resources.
+            </p>
+            <a href="#" class="btn-outline">Explore Project</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- News -->
+    <section class="section section-alt" id="news">
+      <div class="container">
+        <h2 class="section-title"><span>News</span></h2>
+        <div class="news-grid">
+          <article class="news-card">
+            <span class="news-date">December 2026</span>
+            <h3>Fitch Ratings Affirms EGAT at 'BBB+' with Stable Outlook</h3>
+            <p>Reflecting EGAT's strong strategic importance to Thailand's power sector and resilient financial profile.</p>
+          </article>
+          <article class="news-card">
+            <span class="news-date">December 2026</span>
+            <h3>EGAT Advances Green Innovation Support for Clean Energy Transition</h3>
+            <p>New partnerships launched to accelerate grid modernization and low-carbon energy technologies.</p>
+          </article>
+          <article class="news-card">
+            <span class="news-date">December 2026</span>
+            <h3>EGAT and RID Expand Floating Solar Hybrid Projects</h3>
+            <p>Joint development aimed at boosting renewable capacity across key reservoirs nationwide.</p>
+          </article>
+        </div>
+        <div class="center-action">
+          <a href="#" class="btn-primary">See More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EGAT Group -->
+    <section class="section" id="group">
+      <div class="container">
+        <h2 class="section-title"><span>EGAT Group</span></h2>
+        <div class="group-grid">
+          <div class="group-chip">EGCO Group</div>
+          <div class="group-chip">RATCH Group</div>
+          <div class="group-chip">DCAP</div>
+          <div class="group-chip">EGATi</div>
+          <div class="group-chip">EGAT Diamond Service</div>
+          <div class="group-chip">InnoSpace</div>
+          <div class="group-chip">INNOPOWER</div>
+          <div class="group-chip">PE LNG</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <h4>EGAT Head Office</h4>
+        <p>53 Moo 2, Charansanitwong Road, Bang Kruai,<br />Nonthaburi 11130, Thailand</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#mission">EGAT Mission</a></li>
+          <li><a href="#business">EGAT Business</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#news">News</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Language</h4>
+        <p><a href="#" class="lang-link">ภาษาไทย (TH)</a> | <strong>English (EN)</strong></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Clone template for browser extension &amp; AI chatbot integration testing.</p>
+    </div>
+  </footer>
+
+  <!-- Cookie Consent Banner -->
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent">
+    <p>
+      กฟผ. ใช้คุกกี้ที่มีความจำเป็นอย่างยิ่งต่อการทำงานของเว็บไซต์ และมีความประสงค์จะใช้คุกกี้ทางเลือกเพื่อช่วยปรับปรุงประสบการณ์การใช้งาน
+      (ตัวอย่างแบนเนอร์สำหรับจำลองหน้าเว็บจริง)
+    </p>
+    <div class="cookie-actions">
+      <button class="cookie-settings" id="cookieSettings">ตั้งค่าคุกกี้</button>
+      <button class="cookie-accept" id="cookieAccept">ยอมรับทั้งหมด</button>
+    </div>
+  </div>
+
+  <!-- AI Chatbot Floating Popup (Bottom-Right) -->
+  <div class="chatbot-widget" id="chatbotWidget">
+    <div class="chatbot-popup" id="chatbotPopup" role="dialog" aria-label="AI Chatbot" aria-hidden="true">
+      <div class="chatbot-header">
+        <div class="chatbot-title">
+          <span class="chatbot-avatar" aria-hidden="true">AI</span>
+          <div>
+            <strong data-i18n="title">EGAT AI Assistant</strong>
+            <span class="chatbot-status" data-i18n="status">ออนไลน์</span>
+          </div>
+        </div>
+        <div class="chatbot-header-actions">
+          <button type="button" class="chatbot-clear" id="chatbotClear" aria-label="Clear chat history" title="ลบประวัติแชท">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="3 6 5 6 21 6"></polyline>
+              <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path>
+              <path d="M10 11v6"></path>
+              <path d="M14 11v6"></path>
+              <path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"></path>
+            </svg>
+          </button>
+          <button type="button" class="chatbot-lang" id="chatbotLang" aria-label="Switch language">EN</button>
+          <button type="button" class="chatbot-close" id="chatbotClose" aria-label="Close chat">&times;</button>
+        </div>
+      </div>
+
+      <!-- Mode Tabs -->
+      <div class="cb-tabs" role="tablist">
+        <button type="button" class="cb-tab active" data-tab="chat" role="tab" data-i18n="tabChat">แชท</button>
+        <button type="button" class="cb-tab" data-tab="calc" role="tab" data-i18n="tabCalc">คำนวณ</button>
+        <button type="button" class="cb-tab" data-tab="track" role="tab">
+          <span data-i18n="tabTrack">CO₂ ของฉัน</span>
+          <span class="cb-badge" id="trackBadge" hidden></span>
+        </button>
+      </div>
+
+      <!-- Panel 1: Chat -->
+      <div class="cb-panel active" data-panel="chat">
+        <div class="chatbot-messages" id="chatbotMessages"></div>
+        <div class="chatbot-chips" id="chatbotChips"></div>
+        <form class="chatbot-form" id="chatbotForm">
+          <input
+            type="text"
+            id="chatbotInput"
+            class="chatbot-input"
+            placeholder="พิมพ์คำถาม..."
+            autocomplete="off"
+          />
+          <button type="submit" class="chatbot-send" id="chatbotSend" aria-label="Send message">ส่ง</button>
+        </form>
+      </div>
+
+      <!-- Panel 2: Electricity & CO2 Calculator + Old vs Label 5 Comparison -->
+      <div class="cb-panel cb-scroll" data-panel="calc">
+        <div class="cb-card">
+          <h4 data-i18n="calcTitle">คำนวณค่าไฟและ CO₂</h4>
+          <div class="cb-field">
+            <label for="calcAppliance" data-i18n="appliance">เครื่องใช้ไฟฟ้า</label>
+            <select id="calcAppliance"></select>
+          </div>
+          <div class="cb-row2">
+            <div class="cb-field">
+              <label for="calcWatts" data-i18n="watts">กำลังไฟ (วัตต์)</label>
+              <input type="number" id="calcWatts" min="0" step="1" value="120" />
+            </div>
+            <div class="cb-field">
+              <label for="calcQty" data-i18n="qty">จำนวนเครื่อง</label>
+              <input type="number" id="calcQty" min="1" step="1" value="1" />
+            </div>
+          </div>
+          <div class="cb-row2">
+            <div class="cb-field">
+              <label for="calcHours" data-i18n="hours">ชั่วโมง/วัน</label>
+              <input type="number" id="calcHours" min="0" max="24" step="0.5" value="24" />
+            </div>
+            <div class="cb-field">
+              <label for="calcDays" data-i18n="days">วัน/เดือน</label>
+              <input type="number" id="calcDays" min="1" max="31" step="1" value="30" />
+            </div>
+          </div>
+          <div class="cb-row2">
+            <div class="cb-field">
+              <label for="calcRate" data-i18n="rate">ค่าไฟ (บาท/หน่วย)</label>
+              <input type="number" id="calcRate" min="0" step="0.1" value="4.0" />
+            </div>
+            <div class="cb-field">
+              <label for="calcEf" data-i18n="ef">CO₂ (kg/หน่วย)</label>
+              <input type="number" id="calcEf" min="0" step="0.01" value="0.5" />
+            </div>
+          </div>
+
+          <div class="cb-stats">
+            <div class="cb-stat">
+              <span class="cb-stat-label" data-i18n="perMonth">ต่อเดือน</span>
+              <strong><span id="outBahtM">-</span> <small data-i18n="baht">บาท</small></strong>
+              <small><span id="outKwhM">-</span> <span data-i18n="units">หน่วย</span> · <span id="outCo2M">-</span> <span data-i18n="kgco2">kg CO₂</span></small>
+            </div>
+            <div class="cb-stat">
+              <span class="cb-stat-label" data-i18n="perYear">ต่อปี</span>
+              <strong><span id="outBahtY">-</span> <small data-i18n="baht">บาท</small></strong>
+              <small><span id="outKwhY">-</span> <span data-i18n="units">หน่วย</span> · <span id="outCo2Y">-</span> <span data-i18n="kgco2">kg CO₂</span></small>
+            </div>
+          </div>
+          <button type="button" class="cb-btn-secondary" id="calcAsk" data-i18n="askAi">ถาม AI วิธีลดการใช้ไฟของเครื่องนี้</button>
+        </div>
+
+        <div class="cb-card">
+          <h4 data-i18n="cmpTitle">เทียบเครื่องเก่า กับ เครื่องเบอร์ 5</h4>
+          <div class="cb-row2">
+            <div class="cb-field">
+              <label for="cmpOld" data-i18n="oldKwh">เครื่องเก่า (หน่วย/ปี)</label>
+              <input type="number" id="cmpOld" min="0" step="10" value="550" />
+            </div>
+            <div class="cb-field">
+              <label for="cmpNew" data-i18n="newKwh">เครื่องใหม่ (หน่วย/ปี)</label>
+              <input type="number" id="cmpNew" min="0" step="10" value="320" />
+            </div>
+          </div>
+          <div class="cb-save-box">
+            <div><span data-i18n="saveYear">ประหยัดได้ต่อปี</span>: <strong><span id="cmpBaht">-</span> <span data-i18n="baht">บาท</span></strong> (<span id="cmpKwh">-</span> <span data-i18n="units">หน่วย</span>)</div>
+            <div>🌱 -<strong><span id="cmpCo2">-</span></strong> <span data-i18n="kgco2">kg CO₂</span> · 🌳 <span data-i18n="trees">เทียบเท่าต้นไม้</span> <strong><span id="cmpTrees">-</span></strong> <span data-i18n="treesUnit">ต้น</span></div>
+          </div>
+          <button type="button" class="cb-btn-primary" id="cmpSave" data-i18n="addTrack">บันทึกการลด CO₂ นี้</button>
+          <p class="cb-hint" data-i18n="hint">ดูหน่วย/ปีได้จากฉลากเบอร์ 5 · ค่าไฟและค่า CO₂ เป็นค่าประมาณ แก้ได้</p>
+        </div>
+      </div>
+
+      <!-- Panel 3: Saved CO2 Tracker -->
+      <div class="cb-panel cb-scroll" data-panel="track">
+        <div class="cb-track-summary">
+          <div class="cb-track-big">🌱 <span id="trackCo2">0</span> <small data-i18n="kgco2">kg CO₂</small></div>
+          <div class="cb-track-sub" data-i18n="trackTotal">ลด CO₂ รวมต่อปี</div>
+          <div class="cb-track-meta">
+            <span>🌳 <span id="trackTrees">0</span> <span data-i18n="treesUnit">ต้น</span></span>
+            <span>💰 <span id="trackBaht">0</span> <span data-i18n="baht">บาท</span>/<span data-i18n="perYear">ต่อปี</span></span>
+          </div>
+        </div>
+        <h4 class="cb-track-heading" data-i18n="trackTitle">การลด CO₂ ที่บันทึกไว้</h4>
+        <div class="cb-track-list" id="trackList"></div>
+        <button type="button" class="cb-btn-ghost" id="trackReset" data-i18n="reset" hidden>ล้างทั้งหมด</button>
+      </div>
+
+      <!-- Clear Chat Confirmation Overlay -->
+      <div class="cb-confirm-overlay" id="cbConfirmOverlay" role="alertdialog" aria-modal="true" aria-hidden="true">
+        <div class="cb-confirm-box">
+          <h4 data-i18n="clearTitle">ลบประวัติแชททั้งหมด?</h4>
+          <p data-i18n="clearDesc">ข้อความสนทนาทั้งหมดในเครื่องนี้จะถูกลบและไม่สามารถกู้คืนได้</p>
+          <div class="cb-confirm-actions">
+            <button type="button" class="cb-confirm-cancel" id="cbConfirmCancel" data-i18n="cancel">ยกเลิก</button>
+            <button type="button" class="cb-confirm-ok" id="cbConfirmOk" data-i18n="confirmClear">ยืนยันลบ</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button class="chatbot-toggle" id="chatbotToggle" aria-label="Open AI Chatbot" aria-expanded="false">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+      </svg>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="chatbot-widget.js"></script>
+</body>
+</html>
